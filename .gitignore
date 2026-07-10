@@ -73,3 +73,9 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+_asset/
+
+GhostHuntingEquipment/
+
+SM_Notes/
